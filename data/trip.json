@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-19",
+  "stand": "2026-12-03",
   "titel": "JGA 2027",
   "untertitel": "Vierundzwanzig Stunden. Ein Wochenende.",
   "einleitung": "Sechs Freunde, ein eigener Bus und ein Langstreckenklassiker. Hier findet ihr alles zum Wochenende: Programm, Tickets, Unterkunft, Kosten und was noch zu tun ist.",
@@ -9,6 +9,10 @@
   "entscheid": null,
   "entscheidHinweis": "Noch offen: Spa oder Nürburgring. Entscheid bis Ende November 2026.",
   "updates": [
+    {
+      "datum": "2026-12-03",
+      "text": "Neu: Tickets für den Nürburgring sind im Verkauf, Wochenendticket Freitag bis Sonntag ab 71 EUR. Programm beider Rennen an die offiziellen Zeitpläne angepasst."
+    },
     {
       "datum": "2026-11-19",
       "text": "Neu: Vergleich beider Rennen auf der Startseite, Airbnbs mit Parkplatz, Erlebnisse ausser Kartfahren und weitere Restaurants."
@@ -24,25 +28,25 @@
       "ort": "Nürburg, Deutschland",
       "abreise": "2027-05-28T07:00",
       "reise": "Fr 28. bis So 30. Mai 2027",
-      "rennen": "Start Samstag ca. 15 bis 16 Uhr, Ziel Sonntag",
+      "rennen": "Start Samstag 15:00, Ziel Sonntag 15:00 (Zeitplan 2026, 2027 folgt)",
       "distanz": "ca. 530 km, 5.5 Std.",
       "route": "Konstanz, Stuttgart, Karlsruhe, Koblenz. Keine Maut, keine Vignette.",
       "tickets": {
-        "titel": "Eventticket Donnerstag bis Sonntag",
-        "preis": "74 EUR pro Person (Preis 2026)",
-        "inklusive": "Alle offenen Tribünen und Zuschauerbereiche an Nordschleife und Grand Prix Strecke, Fan Shuttle",
-        "status": "Vorverkauf 2027 startet voraussichtlich Ende November 2026. 2026 waren alle Mehrtagestickets vor dem Rennen ausverkauft.",
+        "titel": "Wochenendticket Freitag bis Sonntag",
+        "preis": "71 EUR pro Person",
+        "inklusive": "Freie Platzwahl auf allen offenen Tribünen, Fahrerlager, Zuschauerbereiche an der Nordschleife, Pitwalk, Gridwalk, Drift Show und Fanmeile",
+        "status": "Im Verkauf. Dazu Vorverkaufsgebühr ab 2.9 Prozent, E-Ticket gratis. Parkplatz nicht inbegriffen. Alternativen: Samstag bis Sonntag 65 EUR, Donnerstag bis Sonntag 76 EUR.",
         "links": [
           {
-            "label": "Offizieller Ticketshop Nürburgring",
-            "url": "https://nuerburgring.de"
+            "label": "Wochenendticket Fr bis So kaufen",
+            "url": "https://tickets.nuerburgring.de/events/24h-rennen-2027-lpnyko?lang=de"
           },
           {
-            "label": "Offizielle Seite ADAC 24h Rennen",
-            "url": "https://www.24h-rennen.de/en/home/"
+            "label": "Alle Tickets 24h Rennen",
+            "url": "https://tickets.nuerburgring.de/p/24h-rennen"
           }
         ],
-        "warnung": "Nur offiziell kaufen. Drittseiten wie nurburgring24h.com verlangen 99 statt 74 EUR."
+        "warnung": "Nur im offiziellen Shop tickets.nuerburgring.de kaufen. Drittseiten verlangen deutlich mehr."
       },
       "kart": {
         "name": "Ring Kartbahn",
@@ -54,6 +58,7 @@
         {
           "tag": "Freitag",
           "datum": "28. Mai",
+          "kurz": "Anreise, Top Qualifying, Kartrennen",
           "punkte": [
             {
               "zeit": "07:00",
@@ -61,29 +66,37 @@
             },
             {
               "zeit": "12:30",
-              "text": "Mittag im Café zur Nordschleife bei der Brücke Breidscheid, die Autos fahren 30 m an der Terrasse vorbei."
+              "text": "Mittag im Café zur Nordschleife bei der Brücke Breidscheid."
             },
             {
-              "zeit": "Nachm.",
-              "text": "Top Qualifying, danach Kartrennen in der Ring Kartbahn."
+              "zeit": "13:35",
+              "text": "Top Qualifying 3, das Shootout um die Pole."
             },
             {
-              "zeit": "Abend",
-              "text": "Steak auf dem heissen Stein in der Pistenklause, danach Drift Show und Bar."
+              "zeit": "16:00",
+              "text": "Kartrennen in der Ring Kartbahn, parallel Historische Langstrecke auf der Nordschleife."
+            },
+            {
+              "zeit": "19:30",
+              "text": "Pitwalk in der Boxengasse und Drift Show, danach Steak in der Pistenklause."
             }
-          ],
-          "kurz": "Anreise, Qualifying, Kartrennen"
+          ]
         },
         {
           "tag": "Samstag",
           "datum": "29. Mai",
+          "kurz": "Rennstart, Nacht an der Nordschleife",
           "punkte": [
             {
               "zeit": "Morgen",
-              "text": "Ausschlafen, Fahrerlager oder ADAC 24h Classic."
+              "text": "Ausschlafen, Warm up um 10:00, Tourenwagen Legenden um 11:50."
             },
             {
-              "zeit": "15 bis 16",
+              "zeit": "13:10",
+              "text": "Gridwalk in der Startaufstellung."
+            },
+            {
+              "zeit": "15:00",
               "text": "Rennstart.",
               "highlight": true
             },
@@ -95,19 +108,19 @@
               "zeit": "Nacht",
               "text": "Rennen in der Dunkelheit, XXL Pizza bei Pinocchio in Adenau."
             }
-          ],
-          "kurz": "Rennstart, Nacht an der Nordschleife"
+          ]
         },
         {
           "tag": "Sonntag",
           "datum": "30. Mai",
+          "kurz": "Zieleinlauf, Heimfahrt",
           "punkte": [
             {
               "zeit": "Morgen",
-              "text": "Sonnenaufgang oder Frühstück, Morgenstimmung an der Strecke."
+              "text": "Sonnenaufgang an der Strecke, Frühstück."
             },
             {
-              "zeit": "15 bis 16",
+              "zeit": "15:00",
               "text": "Zieleinlauf.",
               "highlight": true
             },
@@ -115,8 +128,7 @@
               "zeit": "22:00",
               "text": "Ankunft in Landschlacht."
             }
-          ],
-          "kurz": "Zieleinlauf, Heimfahrt"
+          ]
         }
       ],
       "liveSuche": [
@@ -308,10 +320,10 @@
         ],
         "zeilen": [
           {
-            "posten": "Tickets 6 Personen, Eventticket 74 EUR",
+            "posten": "Tickets 6 Personen, Wochenendticket 71 EUR plus Gebühr",
             "werte": [
-              415,
-              415
+              410,
+              410
             ]
           },
           {
@@ -337,8 +349,8 @@
           }
         ]
       },
-      "rennstartKurz": "Sa 15 bis 16 Uhr",
-      "verkaufKurz": "Vorverkauf ab ca. Ende November",
+      "rennstartKurz": "Sa 15:00",
+      "verkaufKurz": "Im Verkauf seit 25. Nov.",
       "erlebnisseHinweis": "Achtung: In der 24h Woche sind Nordschleife, Ring Taxi und Touristenfahrten gesperrt. Die Vorschläge hier gehen auch am Rennwochenende.",
       "erlebnisse": [
         {
@@ -403,7 +415,7 @@
         "titel": "Generalticket mit Paddock, Mittwoch bis Sonntag",
         "preis": "82 EUR pro Person (Preis 2026)",
         "inklusive": "Alle Tribünen, Fan Village mit Konzerten, Paddock und Pit Walks",
-        "status": "Tickets 2027 sind bereits bei Ticketmaster Belgien gelistet.",
+        "status": "Tickets 2027 sind bei Ticketmaster Belgien im Verkauf. Der Preis 2027 ist dort ersichtlich, 2026 waren es 82 EUR.",
         "links": [
           {
             "label": "Offizielle Ticketseite 24h Spa",
@@ -426,6 +438,7 @@
         {
           "tag": "Freitag",
           "datum": "25. Juni",
+          "kurz": "Anreise, Superpole, Kartrennen",
           "punkte": [
             {
               "zeit": "06:30",
@@ -436,8 +449,8 @@
               "text": "Mittag im Le Formule Un, 50 m neben der Strecke."
             },
             {
-              "zeit": "Nachm.",
-              "text": "Paddock und Boxengasse, Track Walk zur Eau Rouge."
+              "zeit": "15:05",
+              "text": "Superpole, die schnellsten 20 fahren um die Pole."
             },
             {
               "zeit": "16:30",
@@ -445,38 +458,42 @@
             },
             {
               "zeit": "Abend",
-              "text": "Belgisches Bier in Stavelot oder Malmedy, Konzert im Fan Village."
+              "text": "Drift Show um 20:00, Pit Walk und Track Walk by Night um 22:45, Konzert im Fan Village."
             }
-          ],
-          "kurz": "Anreise, Paddock, Kartrennen"
+          ]
         },
         {
           "tag": "Samstag",
           "datum": "26. Juni",
+          "kurz": "Rennstart, Nacht an der Eau Rouge",
           "punkte": [
             {
               "zeit": "Morgen",
-              "text": "Ausschlafen, Startaufstellung und Pit Walk."
+              "text": "Ausschlafen, Drift Show um 14:30."
+            },
+            {
+              "zeit": "15:25",
+              "text": "Grid Walk in der Startaufstellung."
             },
             {
               "zeit": "16:30",
-              "text": "Rennstart.",
+              "text": "Rennstart, davor Überflug der F16.",
               "highlight": true
             },
             {
               "zeit": "Abend",
-              "text": "An der Eau Rouge und am Raidillon, später Tribüne bei La Source."
+              "text": "An der Eau Rouge und am Raidillon, Konzerte im Fan Village."
             },
             {
-              "zeit": "Nacht",
-              "text": "Rennen in der Dunkelheit, Konzert im Fan Village."
+              "zeit": "22:30",
+              "text": "Feuerwerk, danach Rennen in der Dunkelheit."
             }
-          ],
-          "kurz": "Rennstart, Nacht an der Eau Rouge"
+          ]
         },
         {
           "tag": "Sonntag",
           "datum": "27. Juni",
+          "kurz": "Zieleinlauf, Heimfahrt",
           "punkte": [
             {
               "zeit": "Morgen",
@@ -484,15 +501,14 @@
             },
             {
               "zeit": "16:30",
-              "text": "Zieleinlauf.",
+              "text": "Zieleinlauf, danach Siegerehrung.",
               "highlight": true
             },
             {
               "zeit": "23:30",
               "text": "Ankunft in Landschlacht. Wer früher heim will, fährt um 12 Uhr und schaut das Finale im Livestream."
             }
-          ],
-          "kurz": "Zieleinlauf, Heimfahrt"
+          ]
         }
       ],
       "liveSuche": [
@@ -752,7 +768,7 @@
     },
     {
       "frist": "Tickets",
-      "text": "Sobald der Vorverkauf läuft, 6 Tickets über den offiziellen Shop kaufen.",
+      "text": "Nürburgring: Tickets sind im Verkauf, 6 Wochenendtickets im offiziellen Shop kaufen, sobald entschieden ist.",
       "erledigt": false
     },
     {
